@@ -229,7 +229,7 @@ export const WEEK_12_GAMES: Game[] = [
   { id: "2026-w12-lv-cle", week: 12, away: "LV", home: "CLE", kickoff: "2026-11-29T13:00:00-05:00", network: "FOX", favorite: "CLE", spread: 6, awayRecord: "4-7", homeRecord: "6-4" },
   { id: "2026-w12-bal-hou", week: 12, away: "BAL", home: "HOU", kickoff: "2026-11-29T13:00:00-05:00", network: "CBS", favorite: "HOU", spread: 6.5, awayRecord: "4-7", homeRecord: "4-6" },
   { id: "2026-w12-nyg-ind", week: 12, away: "NYG", home: "IND", kickoff: "2026-11-29T13:00:00-05:00", network: "FOX", favorite: "NYG", spread: 4.5, awayRecord: "6-3-1", homeRecord: "3-8" },
-  { id: "2026-w12-nyj-mia", week: 12, away: "NYJ", home: "MIA", kickoff: "2026-11-29T13:00:00-05:00", network: "CBS", favorite: "NYJ", spread: 6, awayRecord: "3-8", homeRecord: "1-9" },
+  { id: "2026-w12-nyj-mia", week: 12, away: "NYJ", home: "MIA", kickoff: "2026-11-29T13:00:00-05:00", network: "CBS", favorite: "NYJ", spread: 6.5, awayRecord: "3-8", homeRecord: "1-9" },
   { id: "2026-w12-atl-min", week: 12, away: "ATL", home: "MIN", kickoff: "2026-11-29T13:00:00-05:00", network: "FOX", favorite: "MIN", spread: 6.5, awayRecord: "3-7", homeRecord: "7-3" },
   { id: "2026-w12-ten-jax", week: 12, away: "TEN", home: "JAX", kickoff: "2026-11-29T16:05:00-05:00", network: "CBS", favorite: "JAX", spread: 13.5, awayRecord: "1-9", homeRecord: "7-3" },
   { id: "2026-w12-was-ari", week: 12, away: "WAS", home: "ARI", kickoff: "2026-11-29T16:25:00-05:00", network: "FOX", favorite: "WAS", spread: 6.5, awayRecord: "4-5-1", homeRecord: "3-8" },
