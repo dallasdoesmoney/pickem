@@ -240,11 +240,11 @@ export const WEEK_12_GAMES: Game[] = [
 
 export const WEEK_13_GAMES: Game[] = [
   { id: "2026-w13-kc-lar", week: 13, away: "KC", home: "LAR", kickoff: "2026-12-03T20:15:00-05:00", network: "Prime Video", favorite: "KC", spread: 1.5, awayRecord: "9-3", homeRecord: "7-5" },
-  { id: "2026-w13-det-atl", week: 13, away: "DET", home: "ATL", kickoff: "2026-12-06T13:00:00-05:00", network: "CBS", favorite: "DET", spread: 4.5, awayRecord: "8-3", homeRecord: "3-8" },
+  { id: "2026-w13-det-atl", week: 13, away: "DET", home: "ATL", kickoff: "2026-12-06T13:00:00-05:00", network: "CBS", favorite: "DET", spread: 6.5, awayRecord: "8-3", homeRecord: "3-8" },
   { id: "2026-w13-jax-chi", week: 13, away: "JAX", home: "CHI", kickoff: "2026-12-06T13:00:00-05:00", network: "FOX", favorite: "CHI", spread: 3, awayRecord: "8-3", homeRecord: "9-2" },
   { id: "2026-w13-cin-cle", week: 13, away: "CIN", home: "CLE", kickoff: "2026-12-06T13:00:00-05:00", network: "CBS", favorite: "CIN", spread: 7, awayRecord: "8-3", homeRecord: "6-5" },
   { id: "2026-w13-gb-no", week: 13, away: "GB", home: "NO", kickoff: "2026-12-06T13:00:00-05:00", network: "FOX", favorite: "GB", spread: 5.5, awayRecord: "6-5", homeRecord: "3-8" },
-  { id: "2026-w13-sf-nyg", week: 13, away: "SF", home: "NYG", kickoff: "2026-12-06T13:00:00-05:00", network: "FOX", favorite: "SF", spread: 6.5, awayRecord: "10-1", homeRecord: "7-3-1" },
+  { id: "2026-w13-sf-nyg", week: 13, away: "SF", home: "NYG", kickoff: "2026-12-06T13:00:00-05:00", network: "FOX", favorite: "SF", spread: 7, awayRecord: "10-1", homeRecord: "7-3-1" },
   { id: "2026-w13-lac-tb", week: 13, away: "LAC", home: "TB", kickoff: "2026-12-06T13:00:00-05:00", network: "CBS", favorite: "TB", spread: 6, awayRecord: "1-10", homeRecord: "3-8" },
   { id: "2026-w13-was-ten", week: 13, away: "WAS", home: "TEN", kickoff: "2026-12-06T13:00:00-05:00", network: "CBS", favorite: "WAS", spread: 3.5, awayRecord: "5-5-1", homeRecord: "1-10" },
   { id: "2026-w13-phi-ari", week: 13, away: "PHI", home: "ARI", kickoff: "2026-12-06T16:05:00-05:00", network: "FOX", favorite: "PHI", spread: 4.5, awayRecord: "4-7", homeRecord: "3-9" },
