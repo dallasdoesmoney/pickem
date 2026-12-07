@@ -249,10 +249,10 @@ export const WEEK_13_GAMES: Game[] = [
   { id: "2026-w13-was-ten", week: 13, away: "WAS", home: "TEN", kickoff: "2026-12-06T13:00:00-05:00", network: "CBS", favorite: "WAS", spread: 3.5, awayRecord: "5-6-1", homeRecord: "2-10" },
   { id: "2026-w13-phi-ari", week: 13, away: "PHI", home: "ARI", kickoff: "2026-12-06T16:05:00-05:00", network: "FOX", favorite: "PHI", spread: 3.5, awayRecord: "4-8", homeRecord: "4-9" },
   { id: "2026-w13-mia-den", week: 13, away: "MIA", home: "DEN", kickoff: "2026-12-06T16:05:00-05:00", network: "FOX", favorite: "DEN", spread: 16.5, awayRecord: "1-11", homeRecord: "9-3" },
-  { id: "2026-w13-car-min", week: 13, away: "CAR", home: "MIN", kickoff: "2026-12-06T16:25:00-05:00", network: "CBS", favorite: "MIN", spread: 7, awayRecord: "6-5", homeRecord: "8-3" },
-  { id: "2026-w13-buf-ne", week: 13, away: "BUF", home: "NE", kickoff: "2026-12-06T16:25:00-05:00", network: "CBS", favorite: "BUF", spread: 8.5, awayRecord: "10-1", homeRecord: "6-5" },
-  { id: "2026-w13-hou-pit", week: 13, away: "HOU", home: "PIT", kickoff: "2026-12-06T20:20:00-05:00", network: "NBC", favorite: "HOU", spread: 2.5, awayRecord: "5-6", homeRecord: "7-4" },
-  { id: "2026-w13-dal-sea", week: 13, away: "DAL", home: "SEA", kickoff: "2026-12-07T20:15:00-05:00", network: "ESPN", favorite: "SEA", spread: 7, awayRecord: "5-7", homeRecord: "6-5" },
+  { id: "2026-w13-car-min", week: 13, away: "CAR", home: "MIN", kickoff: "2026-12-06T16:25:00-05:00", network: "CBS", favorite: "MIN", spread: 7, awayRecord: "6-6", homeRecord: "9-3" },
+  { id: "2026-w13-buf-ne", week: 13, away: "BUF", home: "NE", kickoff: "2026-12-06T16:25:00-05:00", network: "CBS", favorite: "BUF", spread: 8.5, awayRecord: "10-2", homeRecord: "7-5" },
+  { id: "2026-w13-hou-pit", week: 13, away: "HOU", home: "PIT", kickoff: "2026-12-06T20:20:00-05:00", network: "NBC", favorite: "HOU", spread: 2.5, awayRecord: "5-7", homeRecord: "8-4" },
+  { id: "2026-w13-dal-sea", week: 13, away: "DAL", home: "SEA", kickoff: "2026-12-07T20:15:00-05:00", network: "ESPN", favorite: "SEA", spread: 6.5, awayRecord: "5-7", homeRecord: "6-5" },
 ];
 
 export const WEEK_14_GAMES: Game[] = [
