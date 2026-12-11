@@ -256,7 +256,7 @@ export const WEEK_13_GAMES: Game[] = [
 ];
 
 export const WEEK_14_GAMES: Game[] = [
-  { id: "2026-w14-min-ne", week: 14, away: "MIN", home: "NE", kickoff: "2026-12-10T20:15:00-05:00", network: "Prime Video", favorite: "MIN", spread: 4.5, awayRecord: "9-3", homeRecord: "7-5" },
+  { id: "2026-w14-min-ne", week: 14, away: "MIN", home: "NE", kickoff: "2026-12-10T20:15:00-05:00", network: "Prime Video", favorite: "MIN", spread: 4.5, awayRecord: "10-3", homeRecord: "7-6" },
   { id: "2026-w14-tb-bal", week: 14, away: "TB", home: "BAL", kickoff: "2026-12-13T13:00:00-05:00", network: "FOX", favorite: "BAL", spread: 2.5, awayRecord: "4-8", homeRecord: "4-8" },
   { id: "2026-w14-no-car", week: 14, away: "NO", home: "CAR", kickoff: "2026-12-13T13:00:00-05:00", network: "CBS", favorite: "CAR", spread: 5.5, awayRecord: "3-9", homeRecord: "6-6" },
   { id: "2026-w14-atl-cle", week: 14, away: "ATL", home: "CLE", kickoff: "2026-12-13T13:00:00-05:00", network: "CBS", favorite: "CLE", spread: 3, awayRecord: "3-9", homeRecord: "7-5" },
@@ -265,9 +265,9 @@ export const WEEK_14_GAMES: Game[] = [
   { id: "2026-w14-den-nyj", week: 14, away: "DEN", home: "NYJ", kickoff: "2026-12-13T13:00:00-05:00", network: "CBS", favorite: "DEN", spread: 3, awayRecord: "9-3", homeRecord: "4-8" },
   { id: "2026-w14-ind-phi", week: 14, away: "IND", home: "PHI", kickoff: "2026-12-13T13:00:00-05:00", network: "FOX", favorite: "PHI", spread: 3, awayRecord: "3-9", homeRecord: "4-8" },
   { id: "2026-w14-hou-was", week: 14, away: "HOU", home: "WAS", kickoff: "2026-12-13T13:00:00-05:00", network: "CBS", favorite: "HOU", spread: 3, awayRecord: "5-7", homeRecord: "5-6-1" },
-  { id: "2026-w14-lac-lv", week: 14, away: "LAC", home: "LV", kickoff: "2026-12-13T16:05:00-05:00", network: "CBS", favorite: "LV", spread: 2.5, awayRecord: "1-11", homeRecord: "5-7" },
+  { id: "2026-w14-lac-lv", week: 14, away: "LAC", home: "LV", kickoff: "2026-12-13T16:05:00-05:00", network: "CBS", favorite: "LV", spread: 3, awayRecord: "1-11", homeRecord: "5-7" },
   { id: "2026-w14-kc-cin", week: 14, away: "KC", home: "CIN", kickoff: "2026-12-13T16:25:00-05:00", network: "FOX", favorite: "KC", spread: 2.5, awayRecord: "9-3", homeRecord: "8-4" },
-  { id: "2026-w14-nyg-sea", week: 14, away: "NYG", home: "SEA", kickoff: "2026-12-13T16:25:00-05:00", network: "FOX", favorite: "SEA", spread: 7.5, awayRecord: "7-4-1", homeRecord: "7-5" },
+  { id: "2026-w14-nyg-sea", week: 14, away: "NYG", home: "SEA", kickoff: "2026-12-13T16:25:00-05:00", network: "FOX", favorite: "SEA", spread: 8.5, awayRecord: "7-4-1", homeRecord: "7-5" },
   { id: "2026-w14-lar-sf", week: 14, away: "LAR", home: "SF", kickoff: "2026-12-13T16:25:00-05:00", network: "FOX", favorite: "SF", spread: 5.5, awayRecord: "7-5", homeRecord: "11-1" },
   { id: "2026-w14-buf-gb", week: 14, away: "BUF", home: "GB", kickoff: "2026-12-13T20:20:00-05:00", network: "NBC", favorite: "BUF", spread: 2.5, awayRecord: "10-2", homeRecord: "7-5" },
   { id: "2026-w14-pit-jax", week: 14, away: "PIT", home: "JAX", kickoff: "2026-12-14T20:15:00-05:00", network: "ESPN", favorite: "JAX", spread: 6.5, awayRecord: "8-4", homeRecord: "8-4" },
