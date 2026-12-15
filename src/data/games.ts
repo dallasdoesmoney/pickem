@@ -274,21 +274,21 @@ export const WEEK_14_GAMES: Game[] = [
 ];
 
 export const WEEK_15_GAMES: Game[] = [
-  { id: "2026-w15-sf-lac", week: 15, away: "SF", home: "LAC", kickoff: "2026-12-17T20:15:00-05:00", network: "Prime Video", favorite: "SF", spread: 11.5, awayRecord: "12-1", homeRecord: "2-11" },
+  { id: "2026-w15-sf-lac", week: 15, away: "SF", home: "LAC", kickoff: "2026-12-17T20:15:00-05:00", network: "Prime Video", favorite: "SF", spread: 10.5, awayRecord: "12-1", homeRecord: "2-11" },
   { id: "2026-w15-sea-phi", week: 15, away: "SEA", home: "PHI", kickoff: "2026-12-19T17:00:00-05:00", network: "FOX", favorite: "SEA", spread: 11.5, awayRecord: "8-5", homeRecord: "4-9" },
   { id: "2026-w15-chi-buf", week: 15, away: "CHI", home: "BUF", kickoff: "2026-12-19T20:20:00-05:00", network: "CBS", favorite: "BUF", spread: 2.5, awayRecord: "11-2", homeRecord: "11-2" },
   { id: "2026-w15-cin-car", week: 15, away: "CIN", home: "CAR", kickoff: "2026-12-20T13:00:00-05:00", network: "FOX", favorite: "CIN", spread: 3.5, awayRecord: "9-4", homeRecord: "7-6" },
   { id: "2026-w15-mia-gb", week: 15, away: "MIA", home: "GB", kickoff: "2026-12-20T13:00:00-05:00", network: "FOX", favorite: "GB", spread: 13.5, awayRecord: "1-12", homeRecord: "7-6" },
-  { id: "2026-w15-jax-hou", week: 15, away: "JAX", home: "HOU", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "JAX", spread: 2.5, awayRecord: "8-4", homeRecord: "5-8" },
-  { id: "2026-w15-cle-nyg", week: 15, away: "CLE", home: "NYG", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "NYG", spread: 2.5, awayRecord: "8-5", homeRecord: "7-5-1" },
-  { id: "2026-w15-bal-pit", week: 15, away: "BAL", home: "PIT", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "PIT", spread: 2.5, awayRecord: "4-9", homeRecord: "8-4" },
+  { id: "2026-w15-jax-hou", week: 15, away: "JAX", home: "HOU", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "HOU", spread: 3.5, awayRecord: "9-4", homeRecord: "5-8" },
+  { id: "2026-w15-cle-nyg", week: 15, away: "CLE", home: "NYG", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "NYG", spread: 3, awayRecord: "8-5", homeRecord: "7-5-1" },
+  { id: "2026-w15-bal-pit", week: 15, away: "BAL", home: "PIT", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "PIT", spread: 2.5, awayRecord: "4-9", homeRecord: "8-5" },
   { id: "2026-w15-no-tb", week: 15, away: "NO", home: "TB", kickoff: "2026-12-20T13:00:00-05:00", network: "FOX", favorite: "TB", spread: 6.5, awayRecord: "3-10", homeRecord: "5-8" },
   { id: "2026-w15-ind-ten", week: 15, away: "IND", home: "TEN", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "TEN", spread: 1.5, awayRecord: "4-9", homeRecord: "2-11" },
   { id: "2026-w15-atl-was", week: 15, away: "ATL", home: "WAS", kickoff: "2026-12-20T13:00:00-05:00", network: "FOX", favorite: "WAS", spread: 5.5, awayRecord: "3-10", homeRecord: "6-6-1" },
   { id: "2026-w15-nyj-ari", week: 15, away: "NYJ", home: "ARI", kickoff: "2026-12-20T16:05:00-05:00", network: "FOX", favorite: "NYJ", spread: 3.5, awayRecord: "4-9", homeRecord: "4-9" },
   { id: "2026-w15-dal-lar", week: 15, away: "DAL", home: "LAR", kickoff: "2026-12-20T16:25:00-05:00", network: "CBS", favorite: "LAR", spread: 3.5, awayRecord: "5-8", homeRecord: "7-6" },
   { id: "2026-w15-den-lv", week: 15, away: "DEN", home: "LV", kickoff: "2026-12-20T16:25:00-05:00", network: "CBS", favorite: "DEN", spread: 6.5, awayRecord: "10-3", homeRecord: "5-8" },
-  { id: "2026-w15-det-min", week: 15, away: "DET", home: "MIN", kickoff: "2026-12-20T20:20:00-05:00", network: "NBC", favorite: "MIN", spread: 3.5, awayRecord: "10-3", homeRecord: "10-3" },
+  { id: "2026-w15-det-min", week: 15, away: "DET", home: "MIN", kickoff: "2026-12-20T20:20:00-05:00", network: "NBC", favorite: "MIN", spread: 4.5, awayRecord: "10-3", homeRecord: "10-3" },
   { id: "2026-w15-ne-kc", week: 15, away: "NE", home: "KC", kickoff: "2026-12-21T20:15:00-05:00", network: "ESPN", favorite: "KC", spread: 10.5, awayRecord: "7-6", homeRecord: "9-4" },
 ];
 
