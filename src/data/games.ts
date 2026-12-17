@@ -285,7 +285,7 @@ export const WEEK_15_GAMES: Game[] = [
   { id: "2026-w15-no-tb", week: 15, away: "NO", home: "TB", kickoff: "2026-12-20T13:00:00-05:00", network: "FOX", favorite: "TB", spread: 6.5, awayRecord: "3-10", homeRecord: "5-8" },
   { id: "2026-w15-ind-ten", week: 15, away: "IND", home: "TEN", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "IND", spread: 1.5, awayRecord: "4-9", homeRecord: "2-11" },
   { id: "2026-w15-atl-was", week: 15, away: "ATL", home: "WAS", kickoff: "2026-12-20T13:00:00-05:00", network: "FOX", favorite: "WAS", spread: 5.5, awayRecord: "3-10", homeRecord: "6-6-1" },
-  { id: "2026-w15-nyj-ari", week: 15, away: "NYJ", home: "ARI", kickoff: "2026-12-20T16:05:00-05:00", network: "FOX", favorite: "NYJ", spread: 4.5, awayRecord: "4-9", homeRecord: "4-9" },
+  { id: "2026-w15-nyj-ari", week: 15, away: "NYJ", home: "ARI", kickoff: "2026-12-20T16:05:00-05:00", network: "FOX", favorite: "NYJ", spread: 5.5, awayRecord: "4-9", homeRecord: "4-9" },
   { id: "2026-w15-dal-lar", week: 15, away: "DAL", home: "LAR", kickoff: "2026-12-20T16:25:00-05:00", network: "CBS", favorite: "LAR", spread: 3.5, awayRecord: "5-8", homeRecord: "7-6" },
   { id: "2026-w15-den-lv", week: 15, away: "DEN", home: "LV", kickoff: "2026-12-20T16:25:00-05:00", network: "CBS", favorite: "DEN", spread: 7, awayRecord: "10-3", homeRecord: "5-8" },
   { id: "2026-w15-det-min", week: 15, away: "DET", home: "MIN", kickoff: "2026-12-20T20:20:00-05:00", network: "NBC", favorite: "MIN", spread: 4.5, awayRecord: "10-3", homeRecord: "10-3" },
