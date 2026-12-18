@@ -279,7 +279,7 @@ export const WEEK_15_GAMES: Game[] = [
   { id: "2026-w15-chi-buf", week: 15, away: "CHI", home: "BUF", kickoff: "2026-12-19T20:20:00-05:00", network: "CBS", favorite: "BUF", spread: 3, awayRecord: "11-2", homeRecord: "11-2" },
   { id: "2026-w15-cin-car", week: 15, away: "CIN", home: "CAR", kickoff: "2026-12-20T13:00:00-05:00", network: "FOX", favorite: "CIN", spread: 3.5, awayRecord: "9-4", homeRecord: "7-6" },
   { id: "2026-w15-mia-gb", week: 15, away: "MIA", home: "GB", kickoff: "2026-12-20T13:00:00-05:00", network: "FOX", favorite: "GB", spread: 13.5, awayRecord: "1-12", homeRecord: "7-6" },
-  { id: "2026-w15-jax-hou", week: 15, away: "JAX", home: "HOU", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "HOU", spread: 3, awayRecord: "9-4", homeRecord: "5-8" },
+  { id: "2026-w15-jax-hou", week: 15, away: "JAX", home: "HOU", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "HOU", spread: 3.5, awayRecord: "9-4", homeRecord: "5-8" },
   { id: "2026-w15-cle-nyg", week: 15, away: "CLE", home: "NYG", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "NYG", spread: 3, awayRecord: "8-5", homeRecord: "7-5-1" },
   { id: "2026-w15-bal-pit", week: 15, away: "BAL", home: "PIT", kickoff: "2026-12-20T13:00:00-05:00", network: "CBS", favorite: "PIT", spread: 2.5, awayRecord: "4-9", homeRecord: "8-5" },
   { id: "2026-w15-no-tb", week: 15, away: "NO", home: "TB", kickoff: "2026-12-20T13:00:00-05:00", network: "FOX", favorite: "TB", spread: 6.5, awayRecord: "3-10", homeRecord: "5-8" },
