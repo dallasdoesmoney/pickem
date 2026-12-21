@@ -288,7 +288,7 @@ export const WEEK_15_GAMES: Game[] = [
   { id: "2026-w15-nyj-ari", week: 15, away: "NYJ", home: "ARI", kickoff: "2026-12-20T16:05:00-05:00", network: "FOX", favorite: "NYJ", spread: 4.5, awayRecord: "5-9", homeRecord: "4-10" },
   { id: "2026-w15-dal-lar", week: 15, away: "DAL", home: "LAR", kickoff: "2026-12-20T16:25:00-05:00", network: "CBS", favorite: "LAR", spread: 3.5, awayRecord: "5-9", homeRecord: "8-6" },
   { id: "2026-w15-den-lv", week: 15, away: "DEN", home: "LV", kickoff: "2026-12-20T16:25:00-05:00", network: "CBS", favorite: "DEN", spread: 6.5, awayRecord: "11-3", homeRecord: "5-9" },
-  { id: "2026-w15-det-min", week: 15, away: "DET", home: "MIN", kickoff: "2026-12-20T20:20:00-05:00", network: "NBC", favorite: "MIN", spread: 3.5, awayRecord: "10-3", homeRecord: "10-3" },
+  { id: "2026-w15-det-min", week: 15, away: "DET", home: "MIN", kickoff: "2026-12-20T20:20:00-05:00", network: "NBC", favorite: "MIN", spread: 3.5, awayRecord: "11-3", homeRecord: "10-4" },
   { id: "2026-w15-ne-kc", week: 15, away: "NE", home: "KC", kickoff: "2026-12-21T20:15:00-05:00", network: "ESPN", favorite: "KC", spread: 10.5, awayRecord: "7-6", homeRecord: "9-4" },
 ];
 
