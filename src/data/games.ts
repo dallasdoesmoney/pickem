@@ -296,7 +296,7 @@ export const WEEK_16_GAMES: Game[] = [
   { id: "2026-w16-hou-phi", week: 16, away: "HOU", home: "PHI", kickoff: "2026-12-24T20:15:00-05:00", network: "Prime Video", favorite: "HOU", spread: 6.5, awayRecord: "6-9", homeRecord: "4-11" },
   { id: "2026-w16-gb-chi", week: 16, away: "GB", home: "CHI", kickoff: "2026-12-25T13:00:00-05:00", network: "Netflix", favorite: "CHI", spread: 3.5, awayRecord: "8-7", homeRecord: "12-3" },
   { id: "2026-w16-buf-den", week: 16, away: "BUF", home: "DEN", kickoff: "2026-12-25T16:30:00-05:00", network: "Netflix", favorite: "BUF", spread: 3, awayRecord: "13-2", homeRecord: "11-4" },
-  { id: "2026-w16-lar-sea", week: 16, away: "LAR", home: "SEA", kickoff: "2026-12-25T20:15:00-05:00", network: "FOX", favorite: "SEA", spread: 3.5, awayRecord: "8-6", homeRecord: "9-5" },
+  { id: "2026-w16-lar-sea", week: 16, away: "LAR", home: "SEA", kickoff: "2026-12-25T20:15:00-05:00", network: "FOX", favorite: "SEA", spread: 3.5, awayRecord: "8-7", homeRecord: "10-5" },
   { id: "2026-w16-cle-bal", week: 16, away: "CLE", home: "BAL", kickoff: "2026-12-27T13:00:00-05:00", network: "CBS", favorite: "BAL", spread: 3, awayRecord: "8-6", homeRecord: "4-9-1" },
   { id: "2026-w16-lac-mia", week: 16, away: "LAC", home: "MIA", kickoff: "2026-12-27T13:00:00-05:00", network: "FOX", favorite: "LAC", spread: 4.5, awayRecord: "2-12", homeRecord: "1-13" },
   { id: "2026-w16-ari-no", week: 16, away: "ARI", home: "NO", kickoff: "2026-12-27T13:00:00-05:00", network: "FOX", favorite: "NO", spread: 6.5, awayRecord: "4-10", homeRecord: "4-10" },
