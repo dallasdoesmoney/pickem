@@ -312,15 +312,15 @@ export const WEEK_16_GAMES: Game[] = [
 ];
 
 export const WEEK_17_GAMES: Game[] = [
-  { id: "2026-w17-bal-cin", week: 17, away: "BAL", home: "CIN", kickoff: "2026-12-31T20:15:00-05:00", network: "Prime Video", favorite: "CIN", spread: 11.5, awayRecord: "5-9-1", homeRecord: "10-5" },
+  { id: "2026-w17-bal-cin", week: 17, away: "BAL", home: "CIN", kickoff: "2026-12-31T20:15:00-05:00", network: "Prime Video", favorite: "CIN", spread: 10.5, awayRecord: "5-9-1", homeRecord: "10-5" },
   { id: "2026-w17-no-atl", week: 17, away: "NO", home: "ATL", kickoff: "2027-01-03T13:00:00-05:00", network: "FOX", favorite: "NO", spread: 2.5, awayRecord: "5-10", homeRecord: "4-11" },
   { id: "2026-w17-sea-car", week: 17, away: "SEA", home: "CAR", kickoff: "2027-01-03T13:00:00-05:00", network: "FOX", favorite: "SEA", spread: 3.5, awayRecord: "10-5", homeRecord: "9-6" },
-  { id: "2026-w17-ind-cle", week: 17, away: "IND", home: "CLE", kickoff: "2027-01-03T13:00:00-05:00", network: "FOX", favorite: "CLE", spread: 6, awayRecord: "4-11", homeRecord: "8-7" },
+  { id: "2026-w17-ind-cle", week: 17, away: "IND", home: "CLE", kickoff: "2027-01-03T13:00:00-05:00", network: "FOX", favorite: "CLE", spread: 6.5, awayRecord: "4-11", homeRecord: "8-7" },
   { id: "2026-w17-nyg-dal", week: 17, away: "NYG", home: "DAL", kickoff: "2027-01-03T13:00:00-05:00", network: "FOX", favorite: "DAL", spread: 3, awayRecord: "8-6-1", homeRecord: "5-10" },
   { id: "2026-w17-buf-mia", week: 17, away: "BUF", home: "MIA", kickoff: "2027-01-03T13:00:00-05:00", network: "CBS", favorite: "BUF", spread: 15.5, awayRecord: "13-2", homeRecord: "1-14" },
   { id: "2026-w17-min-nyj", week: 17, away: "MIN", home: "NYJ", kickoff: "2027-01-03T13:00:00-05:00", network: "CBS", favorite: "MIN", spread: 4.5, awayRecord: "10-5", homeRecord: "6-9" },
   { id: "2026-w17-pit-ten", week: 17, away: "PIT", home: "TEN", kickoff: "2027-01-03T13:00:00-05:00", network: "CBS", favorite: "PIT", spread: 2.5, awayRecord: "8-6-1", homeRecord: "3-12" },
-  { id: "2026-w17-lv-ari", week: 17, away: "LV", home: "ARI", kickoff: "2027-01-03T16:05:00-05:00", network: "CBS", favorite: "LV", spread: 6, awayRecord: "6-9", homeRecord: "4-11" },
+  { id: "2026-w17-lv-ari", week: 17, away: "LV", home: "ARI", kickoff: "2027-01-03T16:05:00-05:00", network: "CBS", favorite: "LV", spread: 5.5, awayRecord: "6-9", homeRecord: "4-11" },
   { id: "2026-w17-det-chi", week: 17, away: "DET", home: "CHI", kickoff: "2027-01-03T16:25:00-05:00", network: "FOX", favorite: "CHI", spread: 5.5, awayRecord: "12-3", homeRecord: "12-3" },
   { id: "2026-w17-phi-sf", week: 17, away: "PHI", home: "SF", kickoff: "2027-01-03T20:20:00-05:00", network: "NBC", favorite: "SF", spread: 16.5, awayRecord: "4-11", homeRecord: "13-2" },
   { id: "2026-w17-hou-gb", week: 17, away: "HOU", home: "GB", kickoff: "2027-01-04T20:15:00-05:00", network: "ESPN", favorite: "GB", spread: 3.5, awayRecord: "6-9", homeRecord: "8-7" },
